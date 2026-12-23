@@ -1,6 +1,12 @@
 ## Release History
 
 
+### 0.0.6 (2026-12-23)
+- [x] Dependency update. Core-js - v.3.52.0;
+- [x] Dependency update. Vue - v.3.5.48;
+- [x] Dependency update. @peter.naydenov/notice - v.2.6.2
+
+
 
 ### 0.0.5 (2026-05-21)
 - [x] Dev deps update. @vue/cli-plugin-babel - v.5.0.9;
