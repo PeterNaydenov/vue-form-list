@@ -12,7 +12,7 @@
     "cover": "vitest run --coverage"
   },
   "dependencies": {
-    "@peter.naydenov/notice": "^2.4.2",
+    "@peter.naydenov/notice": "^2.6.2",
     "core-js": "3.52.0",
     "vue": "3.5.48"
   },
